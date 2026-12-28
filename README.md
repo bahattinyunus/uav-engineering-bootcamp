@@ -2,6 +2,9 @@
 
 # UAV Engineering Bootcamp 🎓🚁
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 İnsansız Hava Araçları (İHA) mühendisliğini, karmaşık denklemlerden ve soyut akademik teorilerden arındırıp; tamamen sahaya, atölyeye ve pratik sistem entegrasyonuna odaklayan açık kaynaklı eğitim müfredatıdır.
 
 Bu depo, modern otonom sistemlerin mimarisini sıfırdan anlamak, donanım seviyesinde lehim yaparak kendi platformunu toplamak ve uçuş kontrol yazılımlarının (Flight Stack) çekirdeğine inmek isteyenler için tasarlanmış kapsamlı bir rehberdir. Amacımız, sadece "kod yazan" değil, donanımın sınırlarını bilen ve sistemin fiziksel gerçeklikleriyle yüzleşebilen "mavi yaka" mühendislik yetkinliklerini kazandırmaktır.
